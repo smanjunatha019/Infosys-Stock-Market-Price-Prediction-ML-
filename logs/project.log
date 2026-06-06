@@ -1,0 +1,22 @@
+2026-06-06 14:40:05 | ERROR | Model files or scaler not found during prediction script startup.
+2026-06-06 14:41:16 | INFO | XGBoost is available and will be trained.
+2026-06-06 14:41:16 | ERROR | Dataset not found during training initialization.
+2026-06-06 14:41:55 | INFO | Successfully downloaded 4937 rows of data for INFY.NS.
+2026-06-06 14:41:55 | INFO | No missing values detected in the downloaded dataset.
+2026-06-06 14:41:55 | INFO | Dataset saved to: C:\Users\S MANJUNATH\OneDrive\Documents\Infosys Stock Market Price Prediction using Machine Learning\data\INFY.csv
+2026-06-06 14:42:12 | INFO | XGBoost is available and will be trained.
+2026-06-06 14:42:12 | INFO | Successfully loaded 4937 rows from dataset.
+2026-06-06 14:42:12 | INFO | Feature engineering complete. 13 features created. Remaining rows: 4737.
+2026-06-06 14:42:15 | INFO | Historical data visualizations saved successfully.
+2026-06-06 14:42:15 | INFO | Scaler saved to: C:\Users\S MANJUNATH\OneDrive\Documents\Infosys Stock Market Price Prediction using Machine Learning\models\scaler.pkl
+2026-06-06 14:42:22 | INFO | Model Linear Regression - RMSE: 23.2586, MAE: 16.4874, R2: 0.9858, DirAcc: 50.63%
+2026-06-06 14:42:22 | INFO | Model Decision Tree - RMSE: 64.7188, MAE: 41.5513, R2: 0.8903, DirAcc: 48.52%
+2026-06-06 14:42:22 | INFO | Model Random Forest (Tuned) - RMSE: 64.0324, MAE: 40.4396, R2: 0.8926, DirAcc: 49.37%
+2026-06-06 14:42:22 | INFO | Model XGBoost (Tuned) - RMSE: 68.6169, MAE: 41.2783, R2: 0.8767, DirAcc: 50.95%
+2026-06-06 14:42:22 | INFO | Best model selected: Linear Regression with R2 0.9858. Saved to C:\Users\S MANJUNATH\OneDrive\Documents\Infosys Stock Market Price Prediction using Machine Learning\models\best_model.pkl.
+2026-06-06 14:42:24 | INFO | Classifier saved to C:\Users\S MANJUNATH\OneDrive\Documents\Infosys Stock Market Price Prediction using Machine Learning\models\best_classifier.pkl
+2026-06-06 14:42:40 | INFO | Successfully loaded model and scaler assets.
+2026-06-06 14:42:40 | INFO | Historical stock price context loaded.
+2026-06-06 14:43:17 | INFO | Logged prediction to history: Pred Price 1547.85, Trend BULLISH.
+2026-06-06 14:46:13 | INFO | Successfully loaded model and scaler assets.
+2026-06-06 14:46:13 | INFO | Historical stock price context loaded.

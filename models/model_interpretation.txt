@@ -1,0 +1,35 @@
+============================================================
+INFOSYS STOCK PRICE PREDICTION - MODEL INTERPRETATION
+============================================================
+Market Trend Context at Training Time: BEARISH
+
+1. FEATURE IMPORTANCE ANALYSIS:
+The most important features for predicting tomorrow's closing price are:
+  - Close: 47.55%
+  - MA200: 18.47%
+  - MA50: 9.19%
+  - High: 7.62%
+  - Prev_Close: 6.33%
+  - Low: 4.80%
+  - Open: 4.21%
+  - MA100: 1.82%
+  - Volatility: 0.00%
+  - Daily_Return: 0.00%
+  - Open_Close_Diff: 0.00%
+  - Volume: 0.00%
+  - Price_Range: 0.00%
+
+EXPLANATION OF TECHNICAL INDICATORS:
+- Prev_Close, Open, Close: Standard price metrics have high correlation because stock prices exhibit short-term momentum. Tomorrow's price is highly anchored to today's price.
+- MA50, MA100, MA200: Long-term moving averages capture macro trends. They smooth out high-frequency noise and act as support/resistance indicators.
+- Volatility (21-day rolling std): Represents recent uncertainty. A wider price dispersion suggests larger price swings, making predictions less accurate and wider confidence ranges necessary.
+- Daily_Return: Measures short term momentum (overbought/oversold states).
+
+2. WHY THE BEST MODEL PERFORMED WELL:
+The selected model is Linear Regression.
+- Linear Regression acts as a robust baseline that performs well when the trend remains highly linear and highly autocorrelated.
+
+3. THE CHALLENGES OF STOCK FORECASTING:
+- Market Efficiency: Stock prices react to new public information (earnings reports, macro policy, geopolitical events) instantly. Historical prices cannot fully capture future sentiment changes.
+- High Noise-to-Signal Ratio: Short-term stock fluctuations are highly random (Brownian motion components). Moving averages filter some noise, but residual volatility is high.
+- Overfitting Risk: Time-series data is highly correlated. Random splits cause severe leakage, which we avoided by using TimeSeriesSplit and sequential splits. However, models can still fail during black-swan events (e.g. Covid crash, recessions).

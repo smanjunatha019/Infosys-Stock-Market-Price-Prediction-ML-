@@ -1,0 +1,42 @@
+============================================================
+INFOSYS STOCK PRICE PREDICTION - MODEL RESULTS SUMMARY
+============================================================
+Generated on: 2026-06-06 14:42:25
+
+REGRESSION PERFORMANCE COMPARISON:
++-----------------------+-------------+------------+------------+----------------------+
+| Model Name            |   RMSE (Rs) |   MAE (Rs) |   R2 Score | Direction Accuracy   |
++=======================+=============+============+============+======================+
+| Naive Baseline        |     23.1206 |    16.3294 |     0.986  | 0.00%                |
++-----------------------+-------------+------------+------------+----------------------+
+| Linear Regression     |     23.2586 |    16.4874 |     0.9858 | 50.63%               |
++-----------------------+-------------+------------+------------+----------------------+
+| Decision Tree         |     64.7188 |    41.5513 |     0.8903 | 48.52%               |
++-----------------------+-------------+------------+------------+----------------------+
+| Random Forest (Tuned) |     64.0324 |    40.4396 |     0.8926 | 49.37%               |
++-----------------------+-------------+------------+------------+----------------------+
+| XGBoost (Tuned)       |     68.6169 |    41.2783 |     0.8767 | 50.95%               |
++-----------------------+-------------+------------+------------+----------------------+
+
+CROSS VALIDATION STATISTICS (TIMESERIES SPLIT - 5 SPLITS):
+- Random Forest (Tuned):
+  * Mean CV RMSE Score: 267.9236 Rs
+  * CV RMSE Std Dev: 0.0781 Rs
+- XGBoost (Tuned):
+  * Mean CV RMSE Score: 280.5543 Rs
+  * CV RMSE Std Dev: 5.7449 Rs
+
+CLASSIFICATION MODEL PERFORMANCE (RF Classifier):
+- Directional Accuracy: 49.47%
+- Precision Score: 48.77%
+- Recall Score: 55.36%
+- ROC AUC Score: 49.03%
+
+RISK METRICS ANALYSIS:
+- Daily Avg Return (%): 0.0649
+- Annualized Return (%): 17.7560
+- Daily Volatility (%): 1.8608
+- Annualized Volatility (%): 29.5397
+- Maximum Drawdown (%): -52.4095
+
+SELECTED BEST MODEL: Linear Regression
